@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.footer {
+    background: #3a5873;
+    color: #fff;
+    padding: 30px 0 20px;
+    font-size: 14px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-menu li {
+    margin-bottom: 10px;
+}
+
+.footer-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: border-bottom 0.2s;
+}
+
+.footer-menu a:hover {
+    border-bottom: 1px solid #fff;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.2s;
+}
+
+.social-icon.facebook {
+    background-image: url('fb_gray.png');
+}
+
+.social-icon.instagram {
+    background-image: url('insta_gray.png');
+}
+
+.social-icon.youtube {
+    background-image: url('youtube_gray.png');
+}
+
+.social-icon.facebook:hover {
+    background-image: url('fb.png');
+}
+
+.social-icon.instagram:hover {
+    background-image: url('insta.png');
+}
+
+.social-icon.youtube:hover {
+    background-image: url('youtube.png');
+}
+
+.footer-line {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 20px auto;
+    width: 90%;
+}
+
+.footer-copy {
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.8;
+    padding-top: 10px;
+}

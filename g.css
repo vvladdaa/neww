@@ -1,0 +1,49 @@
+body {
+    background: #f8f8f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.menu-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.menu {
+    background: #888;
+    border-radius: 8px;
+    padding: 0;
+    width: 320px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 22px 38px;
+    border-bottom: 1px solid #bdbdbd;
+    background: #888;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.menu-item:last-child {
+    border-bottom: none;
+}
+.menu-item .icon {
+    width: 36px;
+    height: 36px;
+    margin-right: 22px;
+}
+.menu-item .text {
+    color: #fff;
+    font-size: 1.18rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.menu-item:hover {
+    background: #555;
+}
+.menu-item:hover .text {
+    color: #fff;
+    font-weight: bold;
+}
